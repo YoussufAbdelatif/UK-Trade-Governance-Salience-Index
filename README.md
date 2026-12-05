@@ -20,4 +20,4 @@ Constructed from the UK House of Commons component of ParlSpeech V2 (Rauh and Sc
 
 ## Reproducibility scope
 
-This release provides the two constructed quarterly index series only. It does not include the underlying parliamentary speech corpus or a full replication package for the paper's macroeconomic estimates.
+This release provides the two constructed quarterly index series only. It does not include the underlying parliamentary speech corpus.
